@@ -1,0 +1,33 @@
+export const navlinks = [
+    {
+        id:1, 
+        url:"#about",
+        lable:'About',
+    },
+    {
+        id:2, 
+        url:'#projects',
+        lable:'Project',
+    },
+    {
+        id:3, 
+        url:'#skills',
+        lable:'Skills',
+    },
+    {
+        id:4, 
+        url:'#experience',
+        lable:'Experience',
+    },
+    {
+        id:5, 
+        url:'#contactMe',
+        lable:'Contact',
+    },
+    {
+        id:6, 
+        url:'#hobbies',
+        lable:'Hobbies',
+    },    
+    
+]
